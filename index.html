@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trái Cây Việt Nam</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f1ffe9;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #138b38, #63c95d);
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+nav {
+    background: #155724;
+    padding: 16px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+section {
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 1100px;
+    background: white;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #218838;
+    border-bottom: 2px solid #4caf50;
+    padding-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #4caf50;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #218838;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #eaffea;
+}
+
+img {
+    width: 120px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+a {
+    color: #16843b;
+}
+
+nav a {
+    color: white;
+}
+
+.detail {
+    background: #f1ffe9;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+button {
+    background: #218838;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+footer {
+    background: #155724;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width:600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    img {
+        width: 75px;
+        height: 65px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ĐẦU TRANG -->
+<header id="trangchu">
+    <h1>🍉 TRÁI CÂY VIỆT NAM 🍊</h1>
+    <p>Hương vị thiên nhiên – Đặc sản ba miền</p>
+</header>
+
+<!-- MENU -->
+<nav>
+    <a href="#trangchu">Trang chủ</a>
+    <a href="#sanpham">Sản phẩm</a>
+    <a href="#vungmien">Vùng miền</a>
+    <a href="#lienhe">Liên hệ</a>
+</nav>
+
+<!-- GIỚI THIỆU -->
+<section>
+    <h2>🌱 Giới thiệu trái cây Việt Nam</h2>
+
+    <p>
+        Việt Nam là đất nước có khí hậu nhiệt đới gió mùa,
+        thuận lợi cho việc trồng và phát triển nhiều loại
+        trái cây thơm ngon. Mỗi vùng miền đều có những loại
+        trái cây đặc sản riêng biệt.
+    </p>
+
+    <p>
+        Trái cây Việt Nam không chỉ phục vụ nhu cầu trong nước
+        mà còn được xuất khẩu sang nhiều quốc gia trên thế giới.
+    </p>
+
+    <h2>Những loại trái cây nổi tiếng</h2>
+
+    <table>
+        <tr>
+            <th>STT</th>
+            <th>Tên trái cây</th>
+            <th>Vùng miền</th>
+            <th>Đặc điểm</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td><a href="#saurieng">Sầu riêng</a></td>
+            <td>Miền Nam</td>
+            <td>Thơm, béo, ngọt</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td><a href="#xoai">Xoài</a></td>
+            <td>Tiền Giang</td>
+            <td>Thơm và ngọt</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td><a href="#thanhlong">Thanh long</a></td>
+            <td>Bình Thuận</td>
+            <td>Ngọt thanh</td>
+        </tr>
+    </table>
+
+    <p><a href="#sanpham">Xem danh sách sản phẩm chi tiết →</a></p>
+</section>
+
+<!-- SẢN PHẨM -->
+<section id="sanpham">
+    <h2>🍎 DANH SÁCH SẢN PHẨM</h2>
+
+    <p>Khám phá những loại trái cây đặc sản của Việt Nam.</p>
+
+    <table>
+        <tr>
+            <th>STT</th>
+            <th>Hình ảnh</th>
+            <th>Tên trái cây</th>
+            <th>Giá tham khảo</th>
+            <th>Chi tiết</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td><img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?w=300" alt="Chuối"></td>
+            <td>Chuối</td>
+            <td>20.000đ/kg</td>
+            <td><a href="#chuoi">Xem</a></td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td><img src="https://images.unsplash.com/photo-1553279768-865429fa0078?w=300" alt="Xoài"></td>
+            <td>Xoài</td>
+            <td>35.000đ/kg</td>
+            <td><a href="#xoai">Xem</a></td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td><img src="https://images.unsplash.com/photo-1547514701-42782101795e?w=300" alt="Cam"></td>
+            <td>Cam</td>
+            <td>30.000đ/kg</td>
+            <td><a href="#cam">Xem</a></td>
+        </tr>
+    </table>
+
+    <h2>Thông tin chi tiết sản phẩm</h2>
+
+    <div class="detail" id="chuoi">
+        <h3>1. Chuối</h3>
+        <p>Chuối là loại trái cây phổ biến, có vị ngọt và dễ ăn.</p>
+        <a href="#sanpham">Quay lại bảng sản phẩm ↑</a>
+    </div>
+
+    <div class="detail" id="xoai">
+        <h3>2. Xoài</h3>
+        <p>Xoài Việt Nam có nhiều giống nổi tiếng, đặc biệt là xoài cát Hòa Lộc.</p>
+        <a href="#sanpham">Quay lại bảng sản phẩm ↑</a>
+    </div>
+
+    <div class="detail" id="cam">
+        <h3>3. Cam</h3>
+        <p>Cam có vị chua ngọt, mọng nước và thường được dùng làm nước ép.</p>
+        <a href="#sanpham">Quay lại bảng sản phẩm ↑</a>
+    </div>
+</section>
+
+<!-- VÙNG MIỀN -->
+<section id="vungmien">
+    <h2>🌴 ĐẶC SẢN TRÁI CÂY BA MIỀN</h2>
+
+    <table>
+        <tr>
+            <th>Vùng miền</th>
+            <th>Trái cây đặc sản</th>
+            <th>Đặc điểm</th>
+        </tr>
+
+        <tr>
+            <td><a href="#mienbac">Miền Bắc</a></td>
+            <td>Vải thiều, nhãn lồng</td>
+            <td>Ngọt thơm</td>
+        </tr>
+
+        <tr>
+            <td><a href="#mientrung">Miền Trung</a></td>
+            <td>Nho, thanh long</td>
+            <td>Đặc trưng khí hậu nắng nóng</td>
+        </tr>
+
+        <tr>
+            <td><a href="#miennam">Miền Nam</a></td>
+            <td>Sầu riêng, xoài, chôm chôm</td>
+            <td>Phong phú, đa dạng</td>
+        </tr>
+    </table>
+
+    <div class="detail" id="mienbac">
+        <h3>1. Miền Bắc</h3>
+        <p>Nổi tiếng với vải thiều Bắc Giang và nhãn lồng Hưng Yên.</p>
+        <a href="#vungmien">Quay lại bảng vùng miền ↑</a>
+    </div>
+
+    <div class="detail" id="mientrung">
+        <h3>2. Miền Trung</h3>
+        <p>Nổi tiếng với nho Ninh Thuận và thanh long Bình Thuận.</p>
+        <a href="#vungmien">Quay lại bảng vùng miền ↑</a>
+    </div>
+
+    <div class="detail" id="miennam">
+        <h3>3. Miền Nam</h3>
+        <p>Đồng bằng sông Cửu Long nổi tiếng với sầu riêng, xoài, chôm chôm và bưởi.</p>
+        <a href="#vungmien">Quay lại bảng vùng miền ↑</a>
+    </div>
+</section>
+
+<!-- LIÊN HỆ -->
+<section id="lienhe">
+    <h2>📞 LIÊN HỆ VỚI CHÚNG TÔI</h2>
+
+    <p>Website giới thiệu và quảng bá trái cây Việt Nam.</p>
+
+    <h3>Gửi lời nhắn</h3>
+
+    <form onsubmit="alert('Cảm ơn bạn đã gửi thông tin!'); return false;">
+
+        <label>Họ và tên:</label>
+        <input type="text" placeholder="Nhập họ tên" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Nhập email" required>
+
+        <label>Nội dung:</label>
+        <textarea rows="5" placeholder="Nhập nội dung"></textarea>
+
+        <button type="submit">Gửi thông tin</button>
+
+    </form>
+</section>
+
+<!-- CHÂN TRANG -->
+<footer>
+    <h3>🍉 TRÁI CÂY VIỆT NAM 🍊</h3>
+    <p>Quảng bá nông sản Việt Nam đến mọi người</p>
+    <p>Thiết kế website bằng HTML và CSS</p>
+    <a href="#trangchu" style="color:yellow">Về đầu trang ↑</a>
+</footer>
+
+</body>
+</html>
